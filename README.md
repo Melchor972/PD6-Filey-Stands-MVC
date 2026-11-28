@@ -33,7 +33,7 @@ NOTA: Este será un ejercicio requerido para realizar una modificación en la si
 
 
 # Video
-
+https://alumnosuady-my.sharepoint.com/:v:/g/personal/a25216423_alumnos_uady_mx/IQCHYvnDH5RTR7Bth1BX4XodAXeMADq6s5AxV9P6g3ourcY?e=cPRoHd
 
 # Requisitos
 

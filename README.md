@@ -81,6 +81,9 @@ RNF-08. Compatibilidad de Entorno y Gestión de Dependencias: El proyecto debe g
 
 
 # Diagrama-Clases 
+<img width="4247" height="1270" alt="diagrama_clases" src="https://github.com/user-attachments/assets/f3970738-15e5-4a9f-bb4d-b0c416387312" />
 
 
 # Diagrama Relacion-Entidad
+<img width="1352" height="426" alt="diagrama_er" src="https://github.com/user-attachments/assets/ce20e57d-1cbd-4f01-a63e-cad24d57cdd6" />
+
